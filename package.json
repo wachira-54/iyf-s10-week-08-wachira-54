@@ -1,0 +1,21 @@
+{
+  "name": "markbook",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wachira-54/iyf-s10-week-08-wachira-54.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/wachira-54/iyf-s10-week-08-wachira-54/issues"
+  },
+  "homepage": "https://github.com/wachira-54/iyf-s10-week-08-wachira-54#readme"
+}
